@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LIMIT = 200;
-const LINE = "Can't go to the gym today, my watch says I already burned 400 calories, and I don't have the heart to tell it that was me panicking after I hit reply-all.";
+const LINE = "Can't hit the gym today, I'm tapering for a marathon I have no intention of running.";
 
 const text = LINE.trim();
 const length = [...text].length;
